@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/logo.png" width="128" alt="FunWall logo"></p>
+<p align="center"><img src="docs/FunWall_logo.png" width="128" alt="FunWall logo"></p>
 
 # FunWall
 
